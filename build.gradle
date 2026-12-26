@@ -88,3 +88,11 @@ publishing {
 		// retrieving dependencies.
 	}
 }
+
+// Package the license scope and attribution with the mod.
+tasks.named('jar', Jar) {
+    from('LICENSE-SCOPE.md') { into 'META-INF/ReverseVillagerTrading' }
+    from('ASSET-LICENSE.txt') { into 'META-INF/ReverseVillagerTrading' }
+    from('THIRD_PARTY_NOTICES.md') { into 'META-INF/ReverseVillagerTrading' }
+    from('THIRD_PARTY_LICENSES') { into 'META-INF/ReverseVillagerTrading/THIRD_PARTY_LICENSES' }
+}

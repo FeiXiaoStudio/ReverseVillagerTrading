@@ -16,4 +16,4 @@ Original instructions, caveats and development status are retained under `docs/o
 
 ## Authors and license
 
-Original author credits and commits are preserved. New organization commits use FeiXiaoStudio. Root LICENSE applies to studio contributions; retained upstream license notices and collaborator credits keep their existing scope. Public visibility, when applicable, does not grant additional redistribution rights.
+工作室自有代码和配置适用[玩法代码许可 1.0](LICENSE)。禁止转载官方 JAR，允许发布自行构建的改版，须提供对应源码并沿用同一许可。工作室原创成品图像可解包，允许署名并附[美术许可](ASSET-LICENSE.txt)后非商业原样分享，禁止修改。详见[授权范围与依赖](LICENSE-SCOPE.md)。
