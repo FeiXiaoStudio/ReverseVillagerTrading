@@ -89,10 +89,13 @@ publishing {
 	}
 }
 
-// Package the license scope and attribution with the mod.
-tasks.named('jar', Jar) {
-    from('LICENSE-SCOPE.md') { into 'META-INF/ReverseVillagerTrading' }
-    from('ASSET-LICENSE.txt') { into 'META-INF/ReverseVillagerTrading' }
-    from('THIRD_PARTY_NOTICES.md') { into 'META-INF/ReverseVillagerTrading' }
-    from('THIRD_PARTY_LICENSES') { into 'META-INF/ReverseVillagerTrading/THIRD_PARTY_LICENSES' }
+// Keep relative links valid in both the installable mod and the sources archive.
+['jar', 'sourcesJar'].each { archiveTask ->
+    tasks.named(archiveTask, Jar) {
+        from('LICENSE') { into 'META-INF/ReverseVillagerTrading' }
+        from('ASSET-LICENSE.txt') { into 'META-INF/ReverseVillagerTrading' }
+        from('LICENSE-SCOPE.md') { into 'META-INF/ReverseVillagerTrading' }
+        from('THIRD_PARTY_NOTICES.md') { into 'META-INF/ReverseVillagerTrading' }
+        from('THIRD_PARTY_LICENSES') { into 'META-INF/ReverseVillagerTrading/THIRD_PARTY_LICENSES' }
+    }
 }
